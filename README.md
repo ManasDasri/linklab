@@ -6,6 +6,8 @@
 [![Axum](https://img.shields.io/badge/Axum-HTTP%20framework-blue)](https://github.com/tokio-rs/axum)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![Status: Shipping in phases](https://img.shields.io/badge/status-shipping%20in%20phases-orange)
+![Crates.io Dependents](https://img.shields.io/crates/dependents/:crate)
+
 
 LinkLab is a URL shortener built for speed and simplicity. The goal is a small,
 fast service that turns long URLs into short links and gets visitors to their
