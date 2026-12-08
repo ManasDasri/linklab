@@ -4,9 +4,10 @@
 
 [![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)](https://www.rust-lang.org/)
 [![Axum](https://img.shields.io/badge/Axum-HTTP%20framework-blue)](https://github.com/tokio-rs/axum)
+[![Tokio](https://img.shields.io/badge/Tokio-Asynchronous%20Runtime-blue)](https://tokio.rs/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![Status: Shipping in phases](https://img.shields.io/badge/status-shipping%20in%20phases-orange)
-[![Tokio](https://img.shields.io/badge/Tokio-Asynchronous%20Runtime-000000)](https://tokio.rs/)
+
 
 
 LinkLab is a URL shortener built for speed and simplicity. The goal is a small,
